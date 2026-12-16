@@ -5,3 +5,6 @@ minimumReleaseAgeExclude:
 
 allowBuilds:
   unrs-resolver: true
+
+overrides:
+  'css-what@>=3 <8.1.0': 8.1.0
