@@ -8,3 +8,4 @@ allowBuilds:
 
 overrides:
   'css-what@>=3 <8.1.0': 8.1.0
+  'domutils@>=2.8.0 <4.1.0': 4.1.2
